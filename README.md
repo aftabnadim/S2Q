@@ -255,4 +255,12 @@ Settings (last folders, theme, GPU / CPU choice, trained-model list) are stored 
 
 ## License
 
-S2Q is released under the [MIT License](LICENSE): you may use, change and share it, including commercially, as long as the copyright notice is kept. S2Q uses other open-source packages (Cellpose, PyTorch, Qt/PyQt6, …), each under its own licence.
+S2Q source code is released under the [BSD 3-Clause License](LICENSE).
+
+The S2Q example data and video tutorials are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/):
+- Example data: https://huggingface.co/datasets/aftabnadim/S2Q-segmentation-data
+- Video tutorials: https://huggingface.co/datasets/aftabnadim/S2Q_video_tutorials
+
+S2Q installs third-party components that keep their own licences, including Cellpose and StarDist (BSD 3-Clause) and PyQt6 (GPL v3). The pretrained Cellpose models were trained on data licensed CC BY-NC; check their terms before any commercial use.
+
+If you use S2Q, its data or its tutorials, please cite the S2Q paper.
